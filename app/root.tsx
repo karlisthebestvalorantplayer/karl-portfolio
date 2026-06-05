@@ -10,6 +10,7 @@ import {
 import type { Route } from "./+types/root";
 import "./app.css";
 
+import { Navbar } from "./components/navbar";
 export const links: Route.LinksFunction = () => [
   { rel: "preconnect", href: "https://fonts.googleapis.com" },
   {
@@ -32,7 +33,8 @@ export function Layout({ children }: { children: React.ReactNode }) {
         <Meta />
         <Links />
       </head>
-      <body>
+      <body className="bg-[#020617] bg-[radial-gradient(circle_at_50%_-20%,#0f172a_0%,#020617_80%)] min-h-screen">
+        <Navbar />
         {children}
         <ScrollRestoration />
         <Scripts />

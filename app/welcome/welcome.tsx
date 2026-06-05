@@ -3,10 +3,10 @@ import logoLight from "./logo-light.svg";
 
 export function Welcome() {
   return (
-    <main className="min-h-screen bg-[#020617] text-slate-200 p-8 font-sans selection:bg-cyan-500/30 flex items-center justify-center">
-      <div className="max-w-2xl w-full border border-slate-800 p-8 rounded-2xl bg-[#0f172a]/50 backdrop-blur-sm shadow-2xl shadow-cyan-900/10">
+    <main className="min-h-screen text-slate-200 p-8 pt-24 font-sans selection:bg-cyan-500/30 flex items-center justify-center">
+      <div className="max-w-2xl w-full border border-slate-800 p-8 rounded-2xl bg-[#0f172a]/40 backdrop-blur-sm shadow-2xl shadow-cyan-500/5">
         <div className="mb-8 border-b border-cyan-500/20 pb-4">
-          <h1 className="text-4xl font-black tracking-tighter text-cyan-400 uppercase italic">
+          <h1 className="text-4xl font-black tracking-tighter text-cyan-400 uppercase italic drop-shadow-[0_0_10px_rgba(34,211,238,0.3)]">
             Karl so tuff
           </h1>
         </div>
